@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Cite the archival publication using verified Zenodo metadata. The author provided record 24222488; its record-specific DOI was not independently retrieved during this repository update."
+title: "Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model"
+authors:
+  - family-names: "Che"
+    given-names: "Lei"
+    orcid: "https://orcid.org/0009-0001-8143-1675"
+    affiliation: "MoveTips Technology (Beijing) Co., Ltd."
+version: "R8"
+url: "https://zenodo.org/records/24222488"
+repository-code: "https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/seven-foundational-challenges"
+abstract: >-
+  Proposes a question-bound HFWM solution architecture for seven interconnected
+  whole-person computation challenges: multiscale coupling, time and history,
+  individual heterogeneity, person-environment-demand relations, latent-state
+  identifiability, cross-domain evidence, and causal inference. Reports
+  74 synthetic software/mathematical checks and 240 finite cases with equal
+  answers from a generic comparator; no independent human or clinical
+  validation, prospective forecasting advantage or treatment effects.
+keywords:
+  - Human Function World Model
+  - HFWM
+  - UOHF
+  - whole-person computation
+  - multiscale coupling
+  - state inference
+  - identifiability
+  - digital twins
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Che"
+      given-names: "Lei"
+      orcid: "https://orcid.org/0009-0001-8143-1675"
+  title: "Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model"
+  year: 2026
+  url: "https://zenodo.org/records/24222488"

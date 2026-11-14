@@ -1,0 +1,352 @@
+{
+  "scope": "Author-written synthetic software and mathematical conformance; no clinical validation or superiority estimate.",
+  "tests_run": 74,
+  "passed": 74,
+  "failures": 0,
+  "errors": 0,
+  "checks": [
+    {
+      "test": "__main__.CausalTests.test_36_joint_law_and_g_formula",
+      "passed": true
+    },
+    {
+      "test": "__main__.CausalTests.test_37_dynamic_policy_matches_oracle",
+      "passed": true
+    },
+    {
+      "test": "__main__.CausalTests.test_38_observational_contrast_differs",
+      "passed": true
+    },
+    {
+      "test": "__main__.CausalTests.test_39_positivity_failure_has_no_causal_answer",
+      "passed": true
+    },
+    {
+      "test": "__main__.CausalTests.test_40_observational_equivalence_does_not_identify",
+      "passed": true
+    },
+    {
+      "test": "__main__.CausalTests.test_41_causal_estimate_does_not_authorize_action",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_30_flux_balance",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_31_rk4_matches_independent_analytic_solution",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_32_wrong_flux_sign_detected",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_33_unstable_step_not_biological_failure",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_34_numerical_margin_bound",
+      "passed": true
+    },
+    {
+      "test": "__main__.DynamicsTests.test_35_model_discrepancy_not_parameter_identification",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_01_initial_outer_bounds",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_02_late_evidence_is_retrospective_at_target",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_03_backdated_write_rejected",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_04_future_observation_rejected",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_05_arrival_after_knowledge_rejected",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_06_frozen_forecast_structure",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_07_export_cannot_mutate_snapshot",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_08_event_collection_is_read_only",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_09_forecast_collection_is_read_only",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_10_hindsight_forecast_rejected",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_11_new_forecast_advances_correct_horizon",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_12_revoke_retains_old_cutoff",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_13_exact_conflict_and_correction",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_14_measurement_noise_not_automatic_conflict",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_15_unqualified_not_individual_evidence",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_16_person_isolation",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_17_duplicate_identity_and_revoke_rejected",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_18_target_event_selection",
+      "passed": true
+    },
+    {
+      "test": "__main__.LedgerTests.test_19_difference_only_not_no_evidence",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_20_interval_solution_with_noise",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_21_empty_set_not_negative_label",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_22_generic_baseline_equivalence",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_23_unanimous_sample_not_exhaustive_truth",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_24_demand_change_not_state_change",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_25_shared_error_not_independent",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_26_safe_active_inquiry",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_27_sampling_event_likelihood",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_28_late_arrival_is_not_no_sample",
+      "passed": true
+    },
+    {
+      "test": "__main__.MathematicalTests.test_29_nonidentifiable_observation_mechanism",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_51_personledger_hindsight_must_be_marked_replay",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_52_personledger_source_lineage_retained_after_revoke",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_53_hmm_future_target_is_not_present_posterior",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_54_hmm_forecast_propagates_from_cutoff_to_later_origin",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_55_hmm_hindsight_issuance_blocked_replay_distinct",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_56_hmm_dependency_sources_frozen_across_retraction",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_57_hmm_qualified_only_source_lineage",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_58_hmm_earlier_person_can_issue_despite_other_person_later",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_59_replay_flag_does_not_downgrade_type_safety",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7PredictionIntegrityTests.test_60_hmm_filter_does_not_use_future_event_observation",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_61_capacity_and_process_separately_supported",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_62_demand_change_not_bodily_change",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_63_outcome_success_not_direct_process_evidence",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_64_capacity_and_engagement_problems_can_coexist",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_65_shared_source_requires_dependence_rule",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_66_no_process_rule_or_context_no_engagement",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_67_safety_hold_is_not_capacity_label",
+      "passed": true
+    },
+    {
+      "test": "__main__.R7TwoAxisBridgeTests.test_68_source_revocation_selectively_changes_person_claim",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_69_partial_capacity_does_not_license_known_engagement",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_70_observed_success_cannot_bypass_unknown_capacity",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_71_shared_source_handled_still_cannot_bypass_unknown_capacity",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_72_capacity_known_problem_can_have_normal_engagement",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_73_capacity_qualified_boundary_can_support_both_axes",
+      "passed": true
+    },
+    {
+      "test": "__main__.R8UnknownCapacityGuardTests.test_74_missing_capacity_source_blocks_known_engagement",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_42_before_late_arrival",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_43_frozen_future_prediction",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_44_late_prior_observation_replays_filter",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_45_historical_prediction_not_rewritten",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_46_revoke_restores_prior_cutoff",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_47_duplicate_measurements_are_not_double_counted",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_48_temporal_order_checks_and_backdating",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_49_person_isolation",
+      "passed": true
+    },
+    {
+      "test": "__main__.TemporalAssimilationTests.test_50_late_record_changes_future_origin_not_historical_forecast",
+      "passed": true
+    }
+  ],
+  "numerical_outputs": {
+    "observational_contrast": "131/196",
+    "g_formula_mu0": "19/80",
+    "g_formula_mu1": "61/80",
+    "g_formula_contrast": "21/40",
+    "exchange_reference": [
+      2.1425459197699985,
+      1.4768037523738395
+    ],
+    "rk4_10_steps": [
+      2.142546409474579,
+      1.4768032626996725
+    ],
+    "rk4_20_steps": [
+      2.142545949002805,
+      1.476803723142927
+    ],
+    "rk4_error_10": 4.89704580441952e-07,
+    "rk4_error_20": 2.9232806397772038e-08,
+    "matched_generic_exact_cases": 240,
+    "noise_target_interval": [
+      "213/100",
+      "227/100"
+    ],
+    "sampling_posterior_seen": "3/4",
+    "sampling_posterior_absent": "1/4",
+    "r8_issued_vs_replay_roles": [
+      "ISSUED_AS_OF_LOG",
+      "RETROSPECTIVE_REPLAY"
+    ],
+    "r8_two_axis_normal": [
+      "NORMAL",
+      "NORMAL"
+    ],
+    "r8_two_axis_demand_changed": [
+      "PROBLEM",
+      "NORMAL"
+    ],
+    "r8_two_axis_required_source_revoked": [
+      "NO_EVIDENCE",
+      "NO_EVIDENCE"
+    ],
+    "r8_ambiguous_capacity_guard": [
+      "NO_EVIDENCE",
+      "NO_EVIDENCE"
+    ]
+  }
+}

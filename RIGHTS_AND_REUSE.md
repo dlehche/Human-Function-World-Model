@@ -11,6 +11,8 @@ Public HFWM publication and documentation content uses **Creative Commons Attrib
 - **From Human-Function Relations to Whole-Person State Understanding and Future Prediction**, temporal methods/protocol preprint — DOI: https://doi.org/10.5281/zenodo.23934150 — CC BY-NC 4.0 under the HFWM repository default; the license on this Zenodo record was not independently retrieved.
 - **From Multimodal Sensing to Warranted Whole-Person Inference**, sensing measurement-to-claim methods/protocol preprint — DOI: https://doi.org/10.5281/zenodo.23936454 — HFWM repository-documentation default CC BY-NC 4.0; specific Zenodo-record license has not been independently verified.
 
+- **Seven Foundational Challenges of Whole-Person Computation**, bilingual R8 theoretical/computational methods preprint — [Zenodo record 24222488](https://zenodo.org/records/24222488), link supplied by author; HFWM publication/documentation default CC BY-NC 4.0. The record-specific Zenodo license and DOI have not been independently retrieved; verify at the archival record.
+
 Publication-specific rights and citation metadata are also maintained inside the corresponding paper directories.
 
 ## Citation

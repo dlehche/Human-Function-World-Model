@@ -151,6 +151,37 @@
       "languageBoundary": "English and Chinese manuscripts represent the same study",
       "evidenceBoundary": "No new human participant study, production HFWM engine demonstration, independent engagement identification, clinical adjudication, predictive advantage or intervention effect",
       "metadataProvenance": "Title, authorship, date, abstract and scope matched user-supplied manuscripts; DOI supplied by author; live Zenodo metadata/record license could not be independently retrieved"
+    },
+    {
+      "id": "seven-foundational-challenges-whole-person-computation",
+      "title": "Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model",
+      "titleChinese": "完整人计算的七项核心科学难题与人体功能世界模型的解决方法",
+      "author": "Lei Che",
+      "authorOrcid": "0009-0001-8143-1675",
+      "manuscriptRevision": "R8",
+      "manuscriptDate": "2026-11-14",
+      "resourceType": "Theoretical and computational methods preprint",
+      "status": "author-linked-zenodo-record-metadata-not-independently-verified",
+      "record": "https://zenodo.org/records/24222488",
+      "doi": null,
+      "doiStatus": "not independently retrieved; no DOI assertion from record number alone",
+      "publicationDate": null,
+      "license": "CC-BY-NC-4.0",
+      "licenseProvenance": "HFWM repository publication/documentation default; Zenodo record-specific license not independently checked",
+      "languageEditions": [
+        "en",
+        "zh"
+      ],
+      "repositoryOverview": "papers/seven-foundational-challenges/README.md",
+      "repositoryOverviewChinese": "papers/seven-foundational-challenges/README.zh-CN.md",
+      "repositoryPathEnglish": "papers/seven-foundational-challenges/SEVEN_CHALLENGES_EN.md",
+      "repositoryPathChinese": "papers/seven-foundational-challenges/SEVEN_CHALLENGES_ZH.md",
+      "repositoryCitation": "papers/seven-foundational-challenges/CITATION.cff",
+      "referenceCode": "papers/seven-foundational-challenges/reference/r8_reference.py",
+      "relationToHFWM": "independent focused seven-challenge solution-architecture preprint building on sixteen antecedents, not a new canonical HFWM framework version",
+      "relationToUOHF": "downstream HFWM research; UOHF Definition 2.1.1 remains authoritative",
+      "evidenceBoundary": "74 author-created synthetic mathematical/software tests and 240 exact finite generic comparator matches; no independent human clinical validation, calibrated whole-body forecast or individual intervention effect",
+      "metadataProvenance": "Author supplied Zenodo record URL and English/Chinese R8 release manuscripts; live Zenodo record metadata and deposited checksums could not be independently retrieved"
     }
   ]
 }

@@ -118,6 +118,23 @@ This paper separates event time from knowledge availability and specifies curren
 
 This focused preprint proposes a question-relative, dependency-aware transfer from validated sensor-derived measures to claims about one continuing person's demand, capacity, actual bodily engagement and consequences. It specifies separate evidence-route qualification and real-person validation requirements. It extends, **but does not replace**, the earlier computational-relations and temporal-understanding papers. The English and Chinese editions are one study, not two independent publications.
 
+## Seven foundational challenges of whole-person computation — HFWM solution architecture (R8)
+
+### Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model
+
+**Author:** Lei Che · **Manuscript:** 14 November 2026 · **Status:** theoretical/computational methods preprint, not peer reviewed.  
+**Record supplied by author:** [Zenodo 24222488](https://zenodo.org/records/24222488); record-specific DOI, file list and license not independently retrievable in this update.  
+**Scope:** seven coupled scientific challenges, a question-bound HFWM execution workflow, and explicit tests/failure conditions. The reference contains 74 synthetic checks and 240 finite generic-comparator equalities, not human/clinical validation.
+
+- [Bilingual paper entry](seven-foundational-challenges/README.md)
+- [中文论文说明](seven-foundational-challenges/README.zh-CN.md)
+- [English complete manuscript](seven-foundational-challenges/SEVEN_CHALLENGES_EN.md)
+- [中文完整论文](seven-foundational-challenges/SEVEN_CHALLENGES_ZH.md)
+- [Synthetic reference code and tests](seven-foundational-challenges/reference/README.md)
+- [Citation metadata](seven-foundational-challenges/CITATION.cff)
+
+This independent focused study synthesizes the previous sixteen UOHF/HFWM works. It does not supersede HFWM V1.0, UOHF Definition 2.1.1, or any original FF/A/F/N/T source formula.
+
 ## Root hypothesis manuscript
 
 ### Human function as a demand-conditioned organising coordinate for whole-person medicine: a testable hypothesis

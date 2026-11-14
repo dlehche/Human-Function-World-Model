@@ -2,7 +2,7 @@
 
 ## A whole-person world model organized through human function
 
-[中文](README.zh-CN.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[Model interoperability V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[Whole-person comparative study](https://doi.org/10.5281/zenodo.23290873)** · **[Verifiable computational relations](https://doi.org/10.5281/zenodo.23922582)** · **[Temporal understanding & prediction](https://doi.org/10.5281/zenodo.23934150)** · **[Sensing-to-claim methods](https://doi.org/10.5281/zenodo.23936454)** · [Whole-person landing page](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [Framework paper](papers/hfwm-framework/HFWM_EN.md) · [Architecture](architecture/README.md) · [Capacity coordinate](capacity-coordinate/README.md) · [Functional Bridge](functional-bridge/README.md) · [Papers](papers/README.md) · [References](references/README.md) · [Public boundary](PUBLIC_RELEASE_BOUNDARY.md) · [Rights](RIGHTS_AND_REUSE.md) · **[What Is a Whole Person?](papers/whole-person-definition/README.md)**
+[中文](README.zh-CN.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[Model interoperability V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[Whole-person comparative study](https://doi.org/10.5281/zenodo.23290873)** · **[Verifiable computational relations](https://doi.org/10.5281/zenodo.23922582)** · **[Temporal understanding & prediction](https://doi.org/10.5281/zenodo.23934150)** · **[Sensing-to-claim methods](https://doi.org/10.5281/zenodo.23936454) · **[Seven challenges (R8)](papers/seven-foundational-challenges/README.md)**** · [Whole-person landing page](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [Framework paper](papers/hfwm-framework/HFWM_EN.md) · [Architecture](architecture/README.md) · [Capacity coordinate](capacity-coordinate/README.md) · [Functional Bridge](functional-bridge/README.md) · [Papers](papers/README.md) · [References](references/README.md) · [Public boundary](PUBLIC_RELEASE_BOUNDARY.md) · [Rights](RIGHTS_AND_REUSE.md) · **[What Is a Whole Person?](papers/whole-person-definition/README.md)**
 
 **Official name:** Human Function World Model  
 **Official abbreviation:** HFWM  
@@ -196,6 +196,14 @@ These essays explain the HFWM research program for a broader scientific and publ
 
 - **[From 1977 to 2026: The Human Function World Model Is Responding to a Question Medicine Has Pursued for Nearly 50 Years](essays/HFWM_1977_TO_2026.md)** · [中文](essays/HFWM_1977_TO_2026.zh-CN.md)
 - **[The Human Function World Model and Medicine: Human Function Exists Independently of Medicine, and Medicine Serves Human Function](essays/HFWM_AND_MEDICINE.md)** · [中文](essays/HFWM_AND_MEDICINE.zh-CN.md)
+
+---
+
+## Latest focused research: seven challenges (R8, 14 November 2026)
+
+**Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model** — a theoretical and computational methods preprint, not peer reviewed. This work connects seven whole-person computation difficulties to the UOHF/HFWM calculation architecture, reports 74 synthetic checks, and explicitly retains the limits of human/clinical validation.
+
+[English full text](papers/seven-foundational-challenges/SEVEN_CHALLENGES_EN.md) · [中文完整论文](papers/seven-foundational-challenges/SEVEN_CHALLENGES_ZH.md) · [Research overview](papers/seven-foundational-challenges/README.md) · [Zenodo record](https://zenodo.org/records/24222488)
 
 ---
 
