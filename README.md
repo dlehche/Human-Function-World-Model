@@ -207,6 +207,14 @@ These essays explain the HFWM research program for a broader scientific and publ
 
 ---
 
+## Focused biological research: human function across scales (R3)
+
+**[Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales](papers/human-function-mechanisms-and-disease/README.md)** · [English full text](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [中文完整论文](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md) · [Zenodo record](https://zenodo.org/records/24492974)
+
+A focused theoretical and conceptual study of human function as a unified scientific language for understanding molecular and cellular capabilities, whole-person functioning, and disease. The English Zenodo deposit is author-reported; exact archive metadata is not independently verified. Both languages constitute one study. UOHF and HFWM framework versions are unchanged.
+
+---
+
 ## Root hypothesis manuscript
 
 **[Human function as a demand-conditioned organising coordinate for whole-person medicine: a testable hypothesis](papers/human-function-hypothesis/HYPOTHESIS_EN.md)** · [中文](papers/human-function-hypothesis/HYPOTHESIS_ZH.md)

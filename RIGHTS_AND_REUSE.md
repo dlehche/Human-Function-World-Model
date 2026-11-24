@@ -13,6 +13,8 @@ Public HFWM publication and documentation content uses **Creative Commons Attrib
 
 - **Seven Foundational Challenges of Whole-Person Computation**, bilingual R8 theoretical/computational methods preprint — [Zenodo record 24222488](https://zenodo.org/records/24222488), link supplied by author; HFWM publication/documentation default CC BY-NC 4.0. The record-specific Zenodo license and DOI have not been independently retrieved; verify at the archival record.
 
+- **Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales**, bilingual R3 conceptual manuscript — [Zenodo record 24492974](https://zenodo.org/records/24492974), English deposit reported by author; repository publication/documentation default CC BY-NC 4.0; archive-specific licensing unverified. See [paper overview](papers/human-function-mechanisms-and-disease/README.md).
+
 Publication-specific rights and citation metadata are also maintained inside the corresponding paper directories.
 
 ## Citation

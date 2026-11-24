@@ -182,6 +182,38 @@
       "relationToUOHF": "downstream HFWM research; UOHF Definition 2.1.1 remains authoritative",
       "evidenceBoundary": "74 author-created synthetic mathematical/software tests and 240 exact finite generic comparator matches; no independent human clinical validation, calibrated whole-body forecast or individual intervention effect",
       "metadataProvenance": "Author supplied Zenodo record URL and English/Chinese R8 release manuscripts; live Zenodo record metadata and deposited checksums could not be independently retrieved"
+    },
+    {
+      "id": "human-function-mechanisms-and-disease",
+      "title": "Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales",
+      "titleChinese": "人体功能：从微观生命机制到疾病的统一理解",
+      "author": "Lei Che",
+      "manuscriptRevision": "R3",
+      "literatureAuditThrough": "2026-11-24",
+      "resourceType": "Theoretical and conceptual research preprint",
+      "status": "author-reported-english-zenodo-deposit-metadata-not-independently-verified",
+      "record": "https://zenodo.org/records/24492974",
+      "doi": null,
+      "doiStatus": "not independently retrieved; record number alone is not DOI verification",
+      "publicationDate": null,
+      "license": "CC-BY-NC-4.0",
+      "licenseProvenance": "HFWM repository default; record-specific Zenodo license unverified",
+      "languageEditions": [
+        "en",
+        "zh"
+      ],
+      "languageBoundary": "One bilingual study; author reports English archive deposit only",
+      "repositoryOverview": "papers/human-function-mechanisms-and-disease/README.md",
+      "repositoryOverviewChinese": "papers/human-function-mechanisms-and-disease/README.zh-CN.md",
+      "repositoryPathEnglish": "papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md",
+      "repositoryPathChinese": "papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md",
+      "repositorySourceEnglish": "papers/human-function-mechanisms-and-disease/source/Human_Function_Mechanisms_and_Disease_EN_R3.docx",
+      "repositorySourceChinese": "papers/human-function-mechanisms-and-disease/source/Human_Function_Mechanisms_and_Disease_ZH_R3.docx",
+      "repositoryCitation": "papers/human-function-mechanisms-and-disease/CITATION.cff",
+      "relationToHFWM": "focused biological and mechanistic elaboration, not a framework version",
+      "relationToUOHF": "inherits root definition and capacity coordinate; no ontology release",
+      "evidenceBoundary": "Literature-based conceptual reconstructions and prospective hypothesis-discrimination procedure; no new experiments, validated clinical outcomes or whole-person simulation",
+      "metadataProvenance": "Author-provided Zenodo record and bilingual R3 manuscripts; original source hashes verified; live archive metadata and deposited bytes not retrieved"
     }
   ]
 }

@@ -183,6 +183,14 @@ HFWM 可以表达医生、护士、物理治疗师、作业治疗师、言语语
 
 ---
 
+## 专题生物学研究：人体功能的跨尺度统一理解（R3）
+
+**[《人体功能：从微观生命机制到疾病的统一理解》](papers/human-function-mechanisms-and-disease/README.zh-CN.md)** · [中文完整论文](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md) · [English](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [Zenodo 记录](https://zenodo.org/records/24492974)
+
+本文以人体功能作为研究人体运行机制的统一科学语言，展开分子、细胞、器官、生理系统及完整人的跨尺度功能关系，并重构心血管、癌症与2型糖尿病案例。英文 Zenodo 上传由作者确认，存档元数据尚未独立核实；中英文为同一研究。本文不改变 UOHF 或 HFWM 的框架版本。
+
+---
+
 ## 根假设母论文
 
 **[《人体功能作为完整人医学中的需求条件化组织坐标：一个可检验的假设》](papers/human-function-hypothesis/HYPOTHESIS_ZH.md)** · [English](papers/human-function-hypothesis/HYPOTHESIS_EN.md)

@@ -135,6 +135,22 @@ This focused preprint proposes a question-relative, dependency-aware transfer fr
 
 This independent focused study synthesizes the previous sixteen UOHF/HFWM works. It does not supersede HFWM V1.0, UOHF Definition 2.1.1, or any original FF/A/F/N/T source formula.
 
+
+## Human function, biological mechanisms and disease across scales — focused conceptual research
+
+### Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales
+
+**Author:** Lei Che · **Manuscript:** R3, literature audit through 24 November 2026 · **Type:** conceptual/theoretical research manuscript; not peer reviewed.  
+**Archive:** [Zenodo 24492974](https://zenodo.org/records/24492974) — author reports English deposit; exact archival metadata and bytes not independently retrieved.  
+**Rights:** repository default CC BY-NC 4.0; record-specific Zenodo license unverified.
+
+- [Bilingual paper overview](human-function-mechanisms-and-disease/README.md) · [中文说明](human-function-mechanisms-and-disease/README.zh-CN.md)
+- [English full text](human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [中文完整论文](human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md)
+- [Original English R3](human-function-mechanisms-and-disease/source/Human_Function_Mechanisms_and_Disease_EN_R3.docx) · [中文 R3 原稿](human-function-mechanisms-and-disease/source/Human_Function_Mechanisms_and_Disease_ZH_R3.docx)
+- [Citation and archive notes](human-function-mechanisms-and-disease/PUBLICATION_NOTES.md)
+
+The article elaborates the unified language for understanding bodily operation across molecular, cellular, organ, system and whole-person scales. It reconstructs cardiovascular, cancer and type 2 diabetes mechanisms and proposes discriminating mechanistic inquiry. Both language editions are one study; no new experimental dataset or validated whole-person simulation is claimed. This focused research does not change UOHF or HFWM framework versions.
+
 ## Root hypothesis manuscript
 
 ### Human function as a demand-conditioned organising coordinate for whole-person medicine: a testable hypothesis

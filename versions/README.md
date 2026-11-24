@@ -25,6 +25,10 @@ The 6 October interoperability paper develops model-network interoperability. Th
 
 The 4 November multimodal-sensing preprint adds a measurement-to-individual-claim evidence-qualification question, using established digital-measurement science and UOHF/HFWM definitions; it does not claim a new sensing device, completed clinical experiment or HFWM framework-version release.
 
+## Focused research addition (repository entry, 24 November 2026)
+
+- [Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales](../papers/human-function-mechanisms-and-disease/README.md) — bilingual R3 conceptual manuscript; [Zenodo 24492974](https://zenodo.org/records/24492974) (English deposit reported by author; exact DOI, archive date, license and deposited file not independently verified). Biological elaboration of human function, not a framework/ontology version. Both language editions represent the same study.
+
 ## Governance rule
 
 Each future public release should record:

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Cite the archival English paper using verified Zenodo metadata when accessible. The author supplied record 24492974; its exact DOI and deposit date were not independently retrieved in this repository update."
+title: "Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales"
+authors:
+  - family-names: Che
+    given-names: Lei
+    affiliation: "MoveTips Technology (Beijing) Co., Ltd."
+version: "R3"
+url: "https://zenodo.org/records/24492974"
+repository-code: "https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-mechanisms-and-disease"
+abstract: >-
+  Develops the biological interpretation of human function as a unified scientific
+  language across scales. Distinguishes local molecular and cellular capabilities,
+  whole-person functional capacity, actual engagement and consequences, using
+  literature-based cardiovascular, cancer and type 2 diabetes reconstructions and
+  a procedure for competing mechanistic hypotheses. No new experimental data or
+  completed whole-person simulation is reported.
+keywords:
+  - human function
+  - molecular function
+  - cellular capability
+  - integrative physiology
+  - disease mechanisms
+  - cross-scale explanation
+  - UOHF
+  - HFWM
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Che
+      given-names: Lei
+  title: "Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales"
+  year: 2026
+  url: "https://zenodo.org/records/24492974"
