@@ -2,7 +2,7 @@
 
 ## A whole-person world model organized through human function
 
-[中文](README.zh-CN.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[Model interoperability V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[Whole-person comparative study](https://doi.org/10.5281/zenodo.23290873)** · **[Verifiable computational relations](https://doi.org/10.5281/zenodo.23922582)** · **[Temporal understanding & prediction](https://doi.org/10.5281/zenodo.23934150)** · **[Sensing-to-claim methods](https://doi.org/10.5281/zenodo.23936454) · **[Seven challenges (R8)](papers/seven-foundational-challenges/README.md)**** · [Whole-person landing page](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [Framework paper](papers/hfwm-framework/HFWM_EN.md) · [Architecture](architecture/README.md) · [Capacity coordinate](capacity-coordinate/README.md) · [Functional Bridge](functional-bridge/README.md) · [Papers](papers/README.md) · [References](references/README.md) · [Public boundary](PUBLIC_RELEASE_BOUNDARY.md) · [Rights](RIGHTS_AND_REUSE.md) · **[What Is a Whole Person?](papers/whole-person-definition/README.md)**
+[中文](README.zh-CN.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[Model interoperability V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[Whole-person comparative study](https://doi.org/10.5281/zenodo.23290873)** · **[Verifiable computational relations](https://doi.org/10.5281/zenodo.23922582)** · **[Temporal understanding & prediction](https://doi.org/10.5281/zenodo.23934150)** · **[Sensing-to-claim methods](https://doi.org/10.5281/zenodo.23936454)** · **[Seven challenges (R8)](papers/seven-foundational-challenges/README.md)** · [Whole-person landing page](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [Framework paper](papers/hfwm-framework/HFWM_EN.md) · [Architecture](architecture/README.md) · [Capacity coordinate](capacity-coordinate/README.md) · [Functional Bridge](functional-bridge/README.md) · **[Bodily problems and mechanisms](papers/human-function-bodily-problems/README.md)** · [Papers](papers/README.md) · [References](references/README.md) · [Public boundary](PUBLIC_RELEASE_BOUNDARY.md) · [Rights](RIGHTS_AND_REUSE.md) · **[What Is a Whole Person?](papers/whole-person-definition/README.md)**
 
 **Official name:** Human Function World Model  
 **Official abbreviation:** HFWM  
@@ -199,7 +199,7 @@ These essays explain the HFWM research program for a broader scientific and publ
 
 ---
 
-## Latest focused research: seven challenges (R8, 14 November 2026)
+## Focused research: seven challenges (R8, 14 November 2026)
 
 **Seven Foundational Challenges of Whole-Person Computation: Solutions Proposed by the Human Function World Model** — a theoretical and computational methods preprint, not peer reviewed. This work connects seven whole-person computation difficulties to the UOHF/HFWM calculation architecture, reports 74 synthetic checks, and explicitly retains the limits of human/clinical validation.
 
@@ -212,6 +212,14 @@ These essays explain the HFWM research program for a broader scientific and publ
 **[Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales](papers/human-function-mechanisms-and-disease/README.md)** · [English full text](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [中文完整论文](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md) · [Zenodo record](https://zenodo.org/records/24492974)
 
 A focused theoretical and conceptual study of human function as a unified scientific language for understanding molecular and cellular capabilities, whole-person functioning, and disease. The English Zenodo deposit is author-reported; exact archive metadata is not independently verified. Both languages constitute one study. UOHF and HFWM framework versions are unchanged.
+
+---
+
+## Focused theoretical research: the person's bodily problems (26 November 2026)
+
+**[Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation](papers/human-function-bodily-problems/README.md)** · [English full text](papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_EN.md) · [中文完整论文](papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_ZH.md) · [Zenodo record](https://zenodo.org/records/24562805)
+
+This study addresses the conditional limits of restricted disease, health and physiological representations, including joint representations under open disease knowledge. It explains why bodily questions may require mechanism-specific and demand-conditioned distinctions and develops human function as the unified scientific language connecting them. It includes executed finite constructions, not new human experimental data or a claim of universal clinical coverage. The author reports archival publication; record-specific metadata remains unverified. The two language editions are one study.
 
 ---
 

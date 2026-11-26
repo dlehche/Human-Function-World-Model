@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the archival paper using the verified Zenodo record metadata when accessible. The author supplied record 24562805; its specific DOI and license were not independently retrieved."
+title: "Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation"
+authors:
+  - family-names: Che
+    given-names: Lei
+    affiliation: "MoveTips Technology (Beijing) Co., Ltd."
+url: "https://zenodo.org/records/24562805"
+repository-code: "https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-bodily-problems"
+abstract: >-
+  Examines the conditional insufficiency of restricted disease, health and
+  physiological representations for understanding a person's bodily problems.
+  Human function relates bodily mechanisms across scales to demands, capacities,
+  actual functional engagement and consequences. Inherited formal results and
+  executed finite constructions identify explanatory requirements and specific
+  repairs; no new human data or universal clinical coverage is claimed.
+keywords:
+  - bodily problems
+  - mechanistic explanation
+  - disease models
+  - health models
+  - physiological models
+  - human function
+  - evidence
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Che
+      given-names: Lei
+  title: "Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation"
+  year: 2026
+  url: "https://zenodo.org/records/24562805"

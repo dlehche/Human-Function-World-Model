@@ -15,6 +15,8 @@ Public HFWM publication and documentation content uses **Creative Commons Attrib
 
 - **Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales**, bilingual R3 conceptual manuscript — [Zenodo record 24492974](https://zenodo.org/records/24492974), English deposit reported by author; repository publication/documentation default CC BY-NC 4.0; archive-specific licensing unverified. See [paper overview](papers/human-function-mechanisms-and-disease/README.md).
 
+- **Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation**, bilingual conceptual/theoretical research preprint — [Zenodo record 24562805](https://zenodo.org/records/24562805), publication reported by author; repository publication/documentation default CC BY-NC 4.0, record-specific license and DOI not independently retrieved. See [paper overview](papers/human-function-bodily-problems/README.md).
+
 Publication-specific rights and citation metadata are also maintained inside the corresponding paper directories.
 
 ## Citation

@@ -151,6 +151,21 @@ This independent focused study synthesizes the previous sixteen UOHF/HFWM works.
 
 The article elaborates the unified language for understanding bodily operation across molecular, cellular, organ, system and whole-person scales. It reconstructs cardiovascular, cancer and type 2 diabetes mechanisms and proposes discriminating mechanistic inquiry. Both language editions are one study; no new experimental dataset or validated whole-person simulation is claimed. This focused research does not change UOHF or HFWM framework versions.
 
+## Bodily problems and mechanistic explanation — focused theoretical research
+
+### Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation
+
+**Author:** Lei Che · **Manuscript date:** 26 November 2026 · **Type:** conceptual and theoretical research preprint with formal and computational support; not peer reviewed.  
+**Archive:** [Zenodo 24562805](https://zenodo.org/records/24562805) — publication reported by the author; record-specific metadata and deposited bytes not independently retrieved.  
+**Rights:** repository publication/documentation default CC BY-NC 4.0; record-specific license unverified.
+
+- [English overview](human-function-bodily-problems/README.md) · [中文说明](human-function-bodily-problems/README.zh-CN.md)
+- [English full text](human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_EN.md) · [中文完整论文](human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_ZH.md)
+- [Original English manuscript](human-function-bodily-problems/source/Human_Function_Bodily_Problems_EN_Final.docx) · [中文 Word 原稿](human-function-bodily-problems/source/Human_Function_Bodily_Problems_ZH_Final.docx)
+- [Citation metadata](human-function-bodily-problems/CITATION.cff) · [Executable finite construction](human-function-bodily-problems/reference/README.md) · [Publication notes](human-function-bodily-problems/PUBLICATION_NOTES.md)
+
+The paper addresses the person's bodily problems and the conditional insufficiency of restricted disease, health and physiological outputs, even when combined. It applies inherited formal results and finite constructions to open disease knowledge, demand-conditioned coverage and mechanism-dependent answers, and proposes human function as a unifying scientific language. The two language editions represent one study. It is not a new framework or ontology release and does not report new human data or universal clinical coverage.
+
 ## Root hypothesis manuscript
 
 ### Human function as a demand-conditioned organising coordinate for whole-person medicine: a testable hypothesis

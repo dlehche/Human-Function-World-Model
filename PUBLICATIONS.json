@@ -214,6 +214,38 @@
       "relationToUOHF": "inherits root definition and capacity coordinate; no ontology release",
       "evidenceBoundary": "Literature-based conceptual reconstructions and prospective hypothesis-discrimination procedure; no new experiments, validated clinical outcomes or whole-person simulation",
       "metadataProvenance": "Author-provided Zenodo record and bilingual R3 manuscripts; original source hashes verified; live archive metadata and deposited bytes not retrieved"
+    },
+    {
+      "id": "human-function-bodily-problems",
+      "title": "Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation",
+      "titleChinese": "为什么疾病模型、健康模型与生理模型不足以理解人的身体所有问题？——人体功能作为统一科学基础",
+      "author": "Lei Che",
+      "manuscriptDate": "2026-11-26",
+      "resourceType": "Conceptual and theoretical research preprint with formal and computational support",
+      "status": "author-reported-zenodo-publication-metadata-not-independently-verified",
+      "record": "https://zenodo.org/records/24562805",
+      "doi": null,
+      "doiStatus": "record-specific DOI not independently retrieved",
+      "publicationDate": null,
+      "license": "CC-BY-NC-4.0",
+      "licenseProvenance": "HFWM repository publication/documentation default; Zenodo record-specific license unverified",
+      "languageEditions": [
+        "en",
+        "zh"
+      ],
+      "languageBoundary": "One bilingual study; archive file list not independently retrieved",
+      "repositoryOverview": "papers/human-function-bodily-problems/README.md",
+      "repositoryOverviewChinese": "papers/human-function-bodily-problems/README.zh-CN.md",
+      "repositoryPathEnglish": "papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_EN.md",
+      "repositoryPathChinese": "papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_ZH.md",
+      "repositorySourceEnglish": "papers/human-function-bodily-problems/source/Human_Function_Bodily_Problems_EN_Final.docx",
+      "repositorySourceChinese": "papers/human-function-bodily-problems/source/Human_Function_Bodily_Problems_ZH_Final.docx",
+      "repositoryCitation": "papers/human-function-bodily-problems/CITATION.cff",
+      "referenceCode": "papers/human-function-bodily-problems/reference/open_knowledge_verify.py",
+      "relationToHFWM": "focused problem-centered theoretical study; not a new framework version",
+      "relationToUohf": "inherits the root definition and formal relations without modifying the ontology",
+      "evidenceBoundary": "Inherited conditional answer-preservation result; executed finite constructions, no new human or animal data, no independent clinical validation or universal coverage",
+      "metadataProvenance": "Author-provided Zenodo link and final bilingual Word manuscripts; exact local source and conversion hashes verified; live archive metadata and deposited bytes not independently retrieved"
     }
   ]
 }

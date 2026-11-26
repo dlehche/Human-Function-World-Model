@@ -29,6 +29,10 @@ The 4 November multimodal-sensing preprint adds a measurement-to-individual-clai
 
 - [Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales](../papers/human-function-mechanisms-and-disease/README.md) — bilingual R3 conceptual manuscript; [Zenodo 24492974](https://zenodo.org/records/24492974) (English deposit reported by author; exact DOI, archive date, license and deposited file not independently verified). Biological elaboration of human function, not a framework/ontology version. Both language editions represent the same study.
 
+## Focused research addition (26 November 2026)
+
+- [Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation](../papers/human-function-bodily-problems/README.md) — one bilingual conceptual/theoretical study with formal and executed finite computational support. [Zenodo 24562805](https://zenodo.org/records/24562805) (author-reported publication; exact DOI, archive date, license and deposited bytes not independently verified). Applies existing definitions and necessity results to the person's bodily problems; not a framework/ontology version or a validated clinical model.
+
 ## Governance rule
 
 Each future public release should record:

@@ -2,7 +2,7 @@
 
 ## 以人体功能为统一坐标的完整人世界模型
 
-[English](README.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[模型互操作 V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[完整人比较研究](https://doi.org/10.5281/zenodo.23290873)** · **[可验证计算关系](https://doi.org/10.5281/zenodo.23922582)** · **[状态理解与未来预测](https://doi.org/10.5281/zenodo.23934150)** · **[感知测量到人体命题](https://doi.org/10.5281/zenodo.23936454) · **[七项科学难题 (R8)](papers/seven-foundational-challenges/README.zh-CN.md)**** · [“完整的人”入口](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [英文完整论文](papers/hfwm-framework/HFWM_EN.md) · [中文完整论文](papers/hfwm-framework/HFWM_ZH.md) · [总体架构](architecture/README.zh-CN.md) · [18+104 能力坐标](capacity-coordinate/README.zh-CN.md) · [Functional Bridge](functional-bridge/README.zh-CN.md) · [论文总览](papers/README.md) · [参考文献](references/README.md) · [公开边界](PUBLIC_RELEASE_BOUNDARY.md) · **[《什么是完整人？》](papers/whole-person-definition/README.md)**
+[English](README.md) · **[HFWM V1.0](https://doi.org/10.5281/zenodo.22685308)** · **[模型互操作 V1.0](https://doi.org/10.5281/zenodo.23180973)** · **[完整人比较研究](https://doi.org/10.5281/zenodo.23290873)** · **[可验证计算关系](https://doi.org/10.5281/zenodo.23922582)** · **[状态理解与未来预测](https://doi.org/10.5281/zenodo.23934150)** · **[感知测量到人体命题](https://doi.org/10.5281/zenodo.23936454)** · **[七项科学难题 (R8)](papers/seven-foundational-challenges/README.zh-CN.md)** · [“完整的人”入口](WHOLE_PERSON_HUMAN_FUNCTION_WORLD_MODEL.md) · [英文完整论文](papers/hfwm-framework/HFWM_EN.md) · [中文完整论文](papers/hfwm-framework/HFWM_ZH.md) · [总体架构](architecture/README.zh-CN.md) · [18+104 能力坐标](capacity-coordinate/README.zh-CN.md) · [Functional Bridge](functional-bridge/README.zh-CN.md) · **[人的身体问题与机制解释](papers/human-function-bodily-problems/README.zh-CN.md)** · [论文总览](papers/README.md) · [参考文献](references/README.md) · [公开边界](PUBLIC_RELEASE_BOUNDARY.md) · **[《什么是完整人？》](papers/whole-person-definition/README.md)**
 
 **正式英文名称：** Human Function World Model  
 **正式简称：** HFWM  
@@ -175,7 +175,7 @@ HFWM 可以表达医生、护士、物理治疗师、作业治疗师、言语语
 
 ---
 
-## 最新专题研究：完整人计算七项科学难题（R8 · 2026年11月14日）
+## 专题研究：完整人计算七项科学难题（R8 · 2026年11月14日）
 
 **《完整人计算的七项核心科学难题与人体功能世界模型的解决方法》**：理论与计算方法预印本，未经同行评议。将七项完整人计算难题与UOHF/HFWM候选机制连接，并报告74项合成参考检查；不宣称已经完成真实全身模型或临床验证。
 
@@ -188,6 +188,14 @@ HFWM 可以表达医生、护士、物理治疗师、作业治疗师、言语语
 **[《人体功能：从微观生命机制到疾病的统一理解》](papers/human-function-mechanisms-and-disease/README.zh-CN.md)** · [中文完整论文](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md) · [English](papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [Zenodo 记录](https://zenodo.org/records/24492974)
 
 本文以人体功能作为研究人体运行机制的统一科学语言，展开分子、细胞、器官、生理系统及完整人的跨尺度功能关系，并重构心血管、癌症与2型糖尿病案例。英文 Zenodo 上传由作者确认，存档元数据尚未独立核实；中英文为同一研究。本文不改变 UOHF 或 HFWM 的框架版本。
+
+---
+
+## 专题理论研究：人的身体问题（2026年11月26日）
+
+**[《为什么疾病模型、健康模型与生理模型不足以理解人的身体所有问题？——人体功能作为统一科学基础》](papers/human-function-bodily-problems/README.zh-CN.md)** · [中文完整论文](papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_ZH.md) · [English full text](papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_EN.md) · [Zenodo 记录](https://zenodo.org/records/24562805)
+
+本文以人的身体问题为研究对象，分析开放疾病知识条件下疾病、健康、生理受限表征及其联合使用的解释边界，以人体功能作为研究人体运行机制的统一科学语言，并以实际执行的有限构造说明需求和机制区别的作用。中英文是同一研究；作者已确认归档发布，实时归档元数据尚未独立核实。本文不构成新的 UOHF 或 HFWM 框架版本，也不宣称已完成真实人体实验或普遍临床验证。
 
 ---
 
